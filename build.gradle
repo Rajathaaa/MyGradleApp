@@ -31,7 +31,7 @@ dependencies {
 
 // Define the main class for the application
 mainClassName = 'App'
- 
+
 task hello{
 doLast{
 println '6D devops class, goodmorning everyone'
